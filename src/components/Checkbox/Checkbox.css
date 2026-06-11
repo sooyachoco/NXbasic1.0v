@@ -1,0 +1,83 @@
+.nb-checkbox {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-family: var(--font-family-base);
+  cursor: pointer;
+  user-select: none;
+}
+
+.nb-checkbox__box { position: relative; display: inline-flex; }
+.nb-checkbox__box input {
+  position: absolute;
+  opacity: 0;
+  width: 100%;
+  height: 100%;
+  margin: 0;
+  cursor: pointer;
+}
+
+.nb-checkbox__mark {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border: 1.5px solid var(--color-bc-400);
+  border-radius: 4px;
+  background: #fff;
+  transition: background-color 0.15s ease, border-color 0.15s ease;
+}
+
+/* Sizes */
+.nb-checkbox--l .nb-checkbox__mark { width: 24px; height: 24px; }
+.nb-checkbox--m .nb-checkbox__mark { width: 20px; height: 20px; }
+.nb-checkbox--s .nb-checkbox__mark { width: 16px; height: 16px; }
+.nb-checkbox--l .nb-checkbox__label { font-size: 16px; }
+.nb-checkbox--m .nb-checkbox__label { font-size: 14px; }
+.nb-checkbox--s .nb-checkbox__label { font-size: 13px; }
+.nb-checkbox__label { color: var(--semantic-text); }
+
+/* Checkmark */
+.nb-checkbox__mark::after {
+  content: '';
+  width: 30%;
+  height: 55%;
+  border: solid #fff;
+  border-width: 0 2px 2px 0;
+  transform: rotate(45deg) translate(-5%, -10%);
+  opacity: 0;
+}
+
+/* Checked */
+.nb-checkbox input:checked + .nb-checkbox__mark {
+  background: var(--color-pc-800);
+  border-color: var(--color-pc-800);
+}
+.nb-checkbox input:checked + .nb-checkbox__mark::after { opacity: 1; }
+
+/* Indeterminate */
+.nb-checkbox input:indeterminate + .nb-checkbox__mark {
+  background: var(--color-pc-800);
+  border-color: var(--color-pc-800);
+}
+.nb-checkbox input:indeterminate + .nb-checkbox__mark::after {
+  content: '';
+  width: 50%;
+  height: 0;
+  border: none;
+  border-top: 2px solid #fff;
+  transform: none;
+  opacity: 1;
+}
+
+/* Focus */
+.nb-checkbox input:focus-visible + .nb-checkbox__mark {
+  outline: 2px solid var(--color-pc-400);
+  outline-offset: 2px;
+}
+
+/* Error */
+.nb-checkbox--error .nb-checkbox__mark { border-color: var(--color-r-300); }
+
+/* Disabled */
+.nb-checkbox--disabled { cursor: not-allowed; opacity: 0.5; }
+.nb-checkbox--disabled .nb-checkbox__mark { background: var(--color-bc-100); }

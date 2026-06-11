@@ -1,0 +1,17 @@
+.nb-link {
+  font-family: var(--font-family-base);
+  cursor: pointer;
+  transition: color 0.15s ease;
+}
+
+.nb-link--primary { color: var(--color-pc-800); }
+.nb-link--primary:hover { color: var(--color-pc-900); }
+.nb-link--secondary { color: var(--color-bc-800); }
+.nb-link--secondary:hover { color: var(--color-bc-1000); }
+.nb-link--danger { color: var(--color-r-300); }
+.nb-link--danger:hover { color: #c33636; }
+
+.nb-link--underline-none { text-decoration: none; }
+.nb-link--underline-always { text-decoration: underline; }
+.nb-link--underline-hover { text-decoration: none; }
+.nb-link--underline-hover:hover { text-decoration: underline; }

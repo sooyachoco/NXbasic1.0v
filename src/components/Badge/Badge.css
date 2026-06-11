@@ -1,0 +1,50 @@
+.nb-badge {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-family: var(--font-family-base);
+  font-weight: var(--font-weight-medium);
+  border: 1px solid transparent;
+  white-space: nowrap;
+}
+
+/* Sizes */
+.nb-badge--l { height: 24px; padding: 0 10px; font-size: 13px; }
+.nb-badge--m { height: 20px; padding: 0 8px; font-size: 12px; }
+.nb-badge--s { height: 18px; padding: 0 6px; font-size: 11px; }
+.nb-badge--xs { height: 16px; padding: 0 5px; font-size: 10px; }
+
+/* Shape */
+.nb-badge--round { border-radius: 999px; }
+.nb-badge--square { border-radius: 4px; }
+
+/* Pastel palette: filled = pastel bg + strong text; outlined = border + strong text */
+.nb-badge--blue.nb-badge--filled { background: var(--color-pblue-100); color: var(--color-pblue-300); }
+.nb-badge--blue.nb-badge--outlined { color: var(--color-pblue-300); border-color: var(--color-pblue-200); }
+
+.nb-badge--cyan.nb-badge--filled { background: var(--color-b-100); color: var(--color-b-300); }
+.nb-badge--cyan.nb-badge--outlined { color: var(--color-b-300); border-color: var(--color-b-200); }
+
+.nb-badge--teal.nb-badge--filled { background: var(--color-g-100); color: var(--color-g-300); }
+.nb-badge--teal.nb-badge--outlined { color: var(--color-g-300); border-color: var(--color-g-200); }
+
+.nb-badge--green.nb-badge--filled { background: var(--color-g-100); color: var(--color-g-300); }
+.nb-badge--green.nb-badge--outlined { color: var(--color-g-300); border-color: var(--color-g-200); }
+
+.nb-badge--yellow.nb-badge--filled { background: var(--color-y-100); color: var(--color-y-300); }
+.nb-badge--yellow.nb-badge--outlined { color: var(--color-y-300); border-color: var(--color-y-200); }
+
+.nb-badge--orange.nb-badge--filled { background: var(--color-y-100); color: #c2670a; }
+.nb-badge--orange.nb-badge--outlined { color: #c2670a; border-color: var(--color-y-200); }
+
+.nb-badge--red.nb-badge--filled { background: var(--color-r-100); color: var(--color-r-300); }
+.nb-badge--red.nb-badge--outlined { color: var(--color-r-300); border-color: var(--color-r-200); }
+
+.nb-badge--pink.nb-badge--filled { background: var(--color-p-100); color: var(--color-p-300); }
+.nb-badge--pink.nb-badge--outlined { color: var(--color-p-300); border-color: var(--color-p-200); }
+
+.nb-badge--purple.nb-badge--filled { background: var(--color-pp-100); color: var(--color-pp-300); }
+.nb-badge--purple.nb-badge--outlined { color: var(--color-pp-300); border-color: var(--color-pp-200); }
+
+.nb-badge--grayblue.nb-badge--filled { background: var(--color-bc-100); color: var(--color-bc-800); }
+.nb-badge--grayblue.nb-badge--outlined { color: var(--color-bc-800); border-color: var(--color-bc-300); }

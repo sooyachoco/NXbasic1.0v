@@ -1,0 +1,33 @@
+.nb-card {
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  border-radius: 12px;
+  background: #fff;
+  font-family: var(--font-family-base);
+}
+.nb-card--outlined { border: 1px solid var(--color-bc-200); }
+.nb-card--filled { background: var(--color-lb-200); }
+.nb-card--clickable { cursor: pointer; transition: box-shadow 0.15s ease, transform 0.15s ease; }
+.nb-card--clickable:hover { box-shadow: 0 8px 24px rgba(0, 0, 0, 0.1); transform: translateY(-2px); }
+
+.nb-card__image { position: relative; width: 100%; background: var(--color-bc-100); }
+.nb-card__image-inner {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.nb-card__image-placeholder {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--color-bc-500);
+  font-size: 14px;
+}
+
+.nb-card__body { display: flex; flex-direction: column; gap: 6px; padding: 16px; }
+.nb-card__title { margin: 0; font-size: 16px; font-weight: var(--font-weight-bold); color: var(--semantic-text-strong); }
+.nb-card__description { margin: 0; font-size: 14px; color: var(--color-bc-700); line-height: 1.5; }
+.nb-card__footer { margin-top: 8px; }

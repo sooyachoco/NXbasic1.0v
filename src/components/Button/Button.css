@@ -1,0 +1,86 @@
+.nb-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  font-family: var(--font-family-base);
+  font-weight: var(--font-weight-medium);
+  border: 1px solid transparent;
+  border-radius: 8px;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: background-color 0.15s ease, border-color 0.15s ease,
+    color 0.15s ease, opacity 0.15s ease;
+}
+
+.nb-button:focus-visible {
+  outline: 2px solid var(--color-pc-400);
+  outline-offset: 2px;
+}
+
+/* ── Sizes ── */
+.nb-button--l { height: 48px; padding: 0 20px; font-size: 16px; border-radius: 10px; }
+.nb-button--m { height: 40px; padding: 0 16px; font-size: 14px; }
+.nb-button--s { height: 36px; padding: 0 14px; font-size: 14px; }
+.nb-button--xs { height: 32px; padding: 0 12px; font-size: 13px; border-radius: 6px; }
+.nb-button--xxs { height: 28px; padding: 0 10px; font-size: 12px; border-radius: 6px; }
+
+/* ── Filled ── */
+.nb-button--filled.nb-button--primary { background: var(--color-pc-800); color: #fff; }
+.nb-button--filled.nb-button--primary:hover:not(:disabled) { background: var(--color-pc-900); }
+.nb-button--filled.nb-button--primary:active:not(:disabled) { background: var(--color-pc-1000); }
+
+.nb-button--filled.nb-button--secondary { background: var(--color-bc-800); color: #fff; }
+.nb-button--filled.nb-button--secondary:hover:not(:disabled) { background: var(--color-bc-900); }
+.nb-button--filled.nb-button--secondary:active:not(:disabled) { background: var(--color-bc-1000); }
+
+.nb-button--filled.nb-button--danger { background: var(--color-r-300); color: #fff; }
+.nb-button--filled.nb-button--danger:hover:not(:disabled) { background: #c33636; }
+
+.nb-button--filled.nb-button--success { background: var(--color-g-300); color: #fff; }
+.nb-button--filled.nb-button--success:hover:not(:disabled) { background: #1f8a30; }
+
+/* ── Outlined ── */
+.nb-button--outlined { background: #fff; }
+.nb-button--outlined.nb-button--primary { color: var(--color-pc-800); border-color: var(--color-pc-800); }
+.nb-button--outlined.nb-button--primary:hover:not(:disabled) { background: var(--color-pc-100); }
+.nb-button--outlined.nb-button--secondary { color: var(--color-bc-800); border-color: var(--color-bc-300); }
+.nb-button--outlined.nb-button--secondary:hover:not(:disabled) { background: var(--color-lb-300); }
+.nb-button--outlined.nb-button--danger { color: var(--color-r-300); border-color: var(--color-r-300); }
+.nb-button--outlined.nb-button--danger:hover:not(:disabled) { background: var(--color-r-100); }
+.nb-button--outlined.nb-button--success { color: var(--color-g-300); border-color: var(--color-g-300); }
+.nb-button--outlined.nb-button--success:hover:not(:disabled) { background: var(--color-g-100); }
+
+/* ── Ghost ── */
+.nb-button--ghost { background: transparent; }
+.nb-button--ghost.nb-button--primary { color: var(--color-pc-800); }
+.nb-button--ghost.nb-button--primary:hover:not(:disabled) { background: var(--color-pc-100); }
+.nb-button--ghost.nb-button--secondary { color: var(--color-bc-800); }
+.nb-button--ghost.nb-button--secondary:hover:not(:disabled) { background: var(--color-lb-300); }
+.nb-button--ghost.nb-button--danger { color: var(--color-r-300); }
+.nb-button--ghost.nb-button--danger:hover:not(:disabled) { background: var(--color-r-100); }
+.nb-button--ghost.nb-button--success { color: var(--color-g-300); }
+.nb-button--ghost.nb-button--success:hover:not(:disabled) { background: var(--color-g-100); }
+
+/* ── Disabled ── */
+.nb-button:disabled {
+  cursor: not-allowed;
+  opacity: 1;
+}
+.nb-button--filled:disabled { background: var(--color-bc-200); color: var(--color-bc-500); }
+.nb-button--outlined:disabled { background: #fff; border-color: var(--color-bc-200); color: var(--color-bc-400); }
+.nb-button--ghost:disabled { color: var(--color-bc-400); }
+
+/* ── Loading spinner ── */
+.nb-button--loading .nb-button__label { opacity: 0.7; }
+.nb-button__spinner {
+  width: 1em;
+  height: 1em;
+  border: 2px solid currentColor;
+  border-right-color: transparent;
+  border-radius: 50%;
+  animation: nb-button-spin 0.6s linear infinite;
+}
+@keyframes nb-button-spin {
+  to { transform: rotate(360deg); }
+}

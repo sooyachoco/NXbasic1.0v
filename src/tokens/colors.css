@@ -1,0 +1,93 @@
+/**
+ * Nexon Basic 1.0 — Color Tokens
+ * Figma FOUNDATION/Color 에서 추출
+ */
+:root {
+  /* Basic Color (Grayscale) */
+  --color-bc-100: #e8ebf2;
+  --color-bc-200: #d2d6e0;
+  --color-bc-300: #c6ccd7;
+  --color-bc-400: #b1b7c4;
+  --color-bc-500: #a1a7b5;
+  --color-bc-600: #8f96a3;
+  --color-bc-700: #747a86;
+  --color-bc-800: #51555d;
+  --color-bc-900: #3d4148;
+  --color-bc-1000: #17191c;
+
+  /* Point Color (Brand Blue) */
+  --color-pc-100: #ecf1f9;
+  --color-pc-200: #cce2ff;
+  --color-pc-300: #b8d7ff;
+  --color-pc-400: #8fbfff;
+  --color-pc-500: #6babff;
+  --color-pc-600: #57a0ff;
+  --color-pc-700: #3d91ff;
+  --color-pc-800: #0a74ff;
+  --color-pc-900: #0056c7;
+  --color-pc-1000: #1e4b85;
+
+  /* White & Black */
+  --color-white: #ffffff;
+  --color-black: #000000;
+
+  /* On Surface */
+  --color-lb-100: #fcfcfd;
+  --color-lb-200: #f9fafb;
+  --color-lb-300: #eef1f6;
+  --color-pb-150: #a0a9ba;
+  --color-db-100: #393c41;
+  --color-db-200: #26282c;
+
+  /* Theme Color — Red */
+  --color-r-100: #fee1e1;
+  --color-r-200: #ef5d5d;
+  --color-r-300: #d84141;
+
+  /* Theme Color — Blue (Cyan) */
+  --color-b-100: #e5f8ff;
+  --color-b-200: #2ec7ff;
+  --color-b-300: #00abf5;
+
+  /* Theme Color — Yellow */
+  --color-y-100: #fff2d1;
+  --color-y-200: #ffbb00;
+  --color-y-300: #dd7f13;
+
+  /* Theme Color — Green */
+  --color-g-100: #e0fae9;
+  --color-g-200: #59e387;
+  --color-g-300: #26a138;
+
+  /* Theme Color — Purple */
+  --color-pp-100: #f7f0ff;
+  --color-pp-200: #9747ff;
+  --color-pp-300: #6c10e5;
+
+  /* Theme Color — Point Blue */
+  --color-pblue-100: #ebefff;
+  --color-pblue-200: #4d76ff;
+  --color-pblue-300: #214bd4;
+
+  /* Theme Color — Pink */
+  --color-p-100: #fcd9ee;
+  --color-p-200: #ef4eae;
+  --color-p-300: #c20f7b;
+
+  /* Semantic aliases */
+  --semantic-primary: var(--color-pc-800);
+  --semantic-primary-hover: var(--color-pc-900);
+  --semantic-primary-pressed: var(--color-pc-1000);
+  --semantic-danger: var(--color-r-300);
+  --semantic-success: var(--color-g-300);
+  --semantic-warning: var(--color-y-300);
+  --semantic-info: var(--color-b-300);
+  --semantic-text-strong: var(--color-bc-1000);
+  --semantic-text: var(--color-bc-900);
+  --semantic-text-sub: var(--color-bc-700);
+  --semantic-text-disabled: var(--color-bc-500);
+  --semantic-border: var(--color-bc-200);
+  --semantic-border-strong: var(--color-bc-400);
+  --semantic-surface: var(--color-white);
+  --semantic-surface-sub: var(--color-lb-200);
+}
