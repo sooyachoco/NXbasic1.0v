@@ -1,0 +1,15 @@
+/**
+ * Nexon Basic 1.0 — Radius Tokens
+ * 출처: src/components/*.css 의 border-radius 실측값
+ * Tab box item 의 7px 는 정규화 대상(6 또는 8)으로 두고 토큰화하지 않음
+ */
+:root {
+  --radius-4: 4px;
+  --radius-6: 6px;
+  --radius-8: 8px;
+  --radius-10: 10px;
+  --radius-12: 12px;
+  --radius-16: 16px;
+  --radius-full: 999px;
+  --radius-circle: 50%;
+}

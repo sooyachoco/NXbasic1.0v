@@ -2,11 +2,11 @@
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  gap: 6px;
+  gap: var(--spacing-6);
   font-family: var(--font-family-base);
   font-weight: var(--font-weight-medium);
   border: 1px solid transparent;
-  border-radius: 8px;
+  border-radius: var(--radius-8);
   cursor: pointer;
   white-space: nowrap;
   transition: background-color 0.15s ease, border-color 0.15s ease,
@@ -19,11 +19,11 @@
 }
 
 /* ── Sizes ── */
-.nb-button--l { height: 48px; padding: 0 20px; font-size: 16px; border-radius: 10px; }
-.nb-button--m { height: 40px; padding: 0 16px; font-size: 14px; }
-.nb-button--s { height: 36px; padding: 0 14px; font-size: 14px; }
-.nb-button--xs { height: 32px; padding: 0 12px; font-size: 13px; border-radius: 6px; }
-.nb-button--xxs { height: 28px; padding: 0 10px; font-size: 12px; border-radius: 6px; }
+.nb-button--l { height: 48px; padding: 0 var(--spacing-20); font-size: 16px; border-radius: var(--radius-10); }
+.nb-button--m { height: 40px; padding: 0 var(--spacing-16); font-size: 14px; }
+.nb-button--s { height: 36px; padding: 0 var(--spacing-14); font-size: 14px; }
+.nb-button--xs { height: 32px; padding: 0 var(--spacing-12); font-size: 13px; border-radius: var(--radius-6); }
+.nb-button--xxs { height: 28px; padding: 0 var(--spacing-10); font-size: 12px; border-radius: var(--radius-6); }
 
 /* ── Filled ── */
 .nb-button--filled.nb-button--primary { background: var(--color-pc-800); color: #fff; }
@@ -35,10 +35,10 @@
 .nb-button--filled.nb-button--secondary:active:not(:disabled) { background: var(--color-bc-1000); }
 
 .nb-button--filled.nb-button--danger { background: var(--color-r-300); color: #fff; }
-.nb-button--filled.nb-button--danger:hover:not(:disabled) { background: #c33636; }
+.nb-button--filled.nb-button--danger:hover:not(:disabled) { background: var(--semantic-danger-hover); }
 
 .nb-button--filled.nb-button--success { background: var(--color-g-300); color: #fff; }
-.nb-button--filled.nb-button--success:hover:not(:disabled) { background: #1f8a30; }
+.nb-button--filled.nb-button--success:hover:not(:disabled) { background: var(--semantic-success-hover); }
 
 /* ── Outlined ── */
 .nb-button--outlined { background: #fff; }
@@ -78,7 +78,7 @@
   height: 1em;
   border: 2px solid currentColor;
   border-right-color: transparent;
-  border-radius: 50%;
+  border-radius: var(--radius-circle);
   animation: nb-button-spin 0.6s linear infinite;
 }
 @keyframes nb-button-spin {

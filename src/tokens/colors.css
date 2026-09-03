@@ -90,4 +90,9 @@
   --semantic-border-strong: var(--color-bc-400);
   --semantic-surface: var(--color-white);
   --semantic-surface-sub: var(--color-lb-200);
+
+  /* Semantic aliases — 컴포넌트 CSS에 하드코딩돼 있던 값 승격. 팔레트(--color-*)에 없는 색이므로 Figma 확인 후 팔레트 편입 여부 결정 */
+  --semantic-danger-hover: #c33636;
+  --semantic-success-hover: #1f8a30;
+  --semantic-warning-text: #c2670a;
 }

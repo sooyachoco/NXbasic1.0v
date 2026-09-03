@@ -1,7 +1,7 @@
 .nb-textfield {
   display: inline-flex;
   flex-direction: column;
-  gap: 4px;
+  gap: var(--spacing-4);
   font-family: var(--font-family-base);
   width: 100%;
 }
@@ -9,16 +9,16 @@
 .nb-textfield__box {
   display: flex;
   align-items: center;
-  gap: 6px;
+  gap: var(--spacing-6);
   border: 1px solid var(--color-bc-300);
-  border-radius: 8px;
+  border-radius: var(--radius-8);
   background: #fff;
   transition: border-color 0.15s ease, box-shadow 0.15s ease;
 }
 
-.nb-textfield__box--l { height: 48px; padding: 0 14px; font-size: 16px; }
-.nb-textfield__box--m { height: 40px; padding: 0 12px; font-size: 14px; }
-.nb-textfield__box--s { height: 36px; padding: 0 10px; font-size: 14px; }
+.nb-textfield__box--l { height: 48px; padding: 0 var(--spacing-14); font-size: 16px; }
+.nb-textfield__box--m { height: 40px; padding: 0 var(--spacing-12); font-size: 14px; }
+.nb-textfield__box--s { height: 36px; padding: 0 var(--spacing-10); font-size: 14px; }
 
 .nb-textfield__box:focus-within {
   border-color: var(--color-pc-800);
@@ -53,5 +53,5 @@
 }
 .nb-textfield__box--disabled .nb-textfield__input { cursor: not-allowed; color: var(--color-bc-500); }
 
-.nb-textfield__helper { margin: 0; padding-left: 2px; font-size: 12px; color: var(--color-bc-600); }
+.nb-textfield__helper { margin: 0; padding-left: var(--spacing-2); font-size: 12px; color: var(--color-bc-600); }
 .nb-textfield__helper--error { color: var(--color-r-300); }

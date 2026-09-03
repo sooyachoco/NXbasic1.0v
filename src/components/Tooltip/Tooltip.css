@@ -7,8 +7,8 @@
 .nb-tooltip {
   position: absolute;
   z-index: 100;
-  padding: 6px 10px;
-  border-radius: 6px;
+  padding: var(--spacing-6) var(--spacing-10);
+  border-radius: var(--radius-6);
   background: var(--color-bc-1000);
   color: #fff;
   font-family: var(--font-family-base);
@@ -22,7 +22,7 @@
 }
 .nb-tooltip--visible { opacity: 1; visibility: visible; }
 
-.nb-tooltip--box { max-width: 240px; white-space: normal; padding: 10px 12px; }
+.nb-tooltip--box { max-width: 240px; white-space: normal; padding: var(--spacing-10) var(--spacing-12); }
 
 /* Placement */
 .nb-tooltip--top { bottom: 100%; left: 50%; transform: translateX(-50%); margin-bottom: var(--nb-tooltip-offset); }
