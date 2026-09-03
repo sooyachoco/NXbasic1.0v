@@ -1,9 +1,9 @@
 .nb-noti {
   display: flex;
   align-items: flex-start;
-  gap: 10px;
-  padding: 14px 16px;
-  border-radius: 10px;
+  gap: var(--spacing-10);
+  padding: var(--spacing-14) var(--spacing-16);
+  border-radius: var(--radius-10);
   border: 1px solid transparent;
   font-family: var(--font-family-base);
   min-width: 280px;
@@ -16,7 +16,7 @@
   width: 20px;
   height: 20px;
   flex-shrink: 0;
-  border-radius: 50%;
+  border-radius: var(--radius-circle);
   color: #fff;
   font-size: 13px;
   font-weight: var(--font-weight-bold);
@@ -24,14 +24,14 @@
 
 .nb-noti__content { flex: 1; min-width: 0; }
 .nb-noti__title { margin: 0; font-size: 14px; font-weight: var(--font-weight-bold); color: var(--semantic-text-strong); }
-.nb-noti__desc { margin: 2px 0 0; font-size: 13px; color: var(--color-bc-700); line-height: 1.5; }
+.nb-noti__desc { margin: var(--spacing-2) 0 0; font-size: 13px; color: var(--color-bc-700); line-height: 1.5; }
 
 .nb-noti__close {
   flex-shrink: 0;
   width: 22px;
   height: 22px;
   border: none;
-  border-radius: 6px;
+  border-radius: var(--radius-6);
   background: transparent;
   color: var(--color-bc-600);
   font-size: 18px;

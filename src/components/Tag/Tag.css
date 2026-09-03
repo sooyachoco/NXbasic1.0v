@@ -1,18 +1,18 @@
 .nb-tag {
   display: inline-flex;
   align-items: center;
-  gap: 4px;
+  gap: var(--spacing-4);
   font-family: var(--font-family-base);
   font-weight: var(--font-weight-medium);
   border: 1px solid transparent;
-  border-radius: 6px;
+  border-radius: var(--radius-6);
   white-space: nowrap;
 }
 
 /* Sizes */
-.nb-tag--l { height: 32px; padding: 0 12px; font-size: 14px; }
-.nb-tag--m { height: 28px; padding: 0 10px; font-size: 13px; }
-.nb-tag--s { height: 24px; padding: 0 8px; font-size: 12px; }
+.nb-tag--l { height: 32px; padding: 0 var(--spacing-12); font-size: 14px; }
+.nb-tag--m { height: 28px; padding: 0 var(--spacing-10); font-size: 13px; }
+.nb-tag--s { height: 24px; padding: 0 var(--spacing-8); font-size: 12px; }
 
 /* Filled */
 .nb-tag--filled.nb-tag--primary { background: var(--color-pc-100); color: var(--color-pc-900); }
@@ -36,7 +36,7 @@
   height: 16px;
   padding: 0;
   border: none;
-  border-radius: 50%;
+  border-radius: var(--radius-circle);
   background: transparent;
   color: inherit;
   font-size: 14px;

@@ -1,6 +1,6 @@
 .nb-tab { font-family: var(--font-family-base); width: 100%; }
 
-.nb-tab__list { display: inline-flex; gap: 4px; }
+.nb-tab__list { display: inline-flex; gap: var(--spacing-4); }
 .nb-tab__list--fill-justify { display: flex; width: 100%; }
 .nb-tab__list--fill-justify .nb-tab__item { flex: 1; }
 
@@ -20,9 +20,9 @@
 .nb-tab__item:disabled { color: var(--color-bc-400); cursor: not-allowed; }
 
 /* Sizes */
-.nb-tab__list--m .nb-tab__item { height: 44px; padding: 0 16px; font-size: 15px; }
-.nb-tab__list--s .nb-tab__item { height: 38px; padding: 0 14px; font-size: 14px; }
-.nb-tab__list--xs .nb-tab__item { height: 32px; padding: 0 12px; font-size: 13px; }
+.nb-tab__list--m .nb-tab__item { height: 44px; padding: 0 var(--spacing-16); font-size: 15px; }
+.nb-tab__list--s .nb-tab__item { height: 38px; padding: 0 var(--spacing-14); font-size: 14px; }
+.nb-tab__list--xs .nb-tab__item { height: 32px; padding: 0 var(--spacing-12); font-size: 13px; }
 
 /* underline */
 .nb-tab__list--underline { border-bottom: 1px solid var(--color-bc-200); gap: 0; }
@@ -38,16 +38,16 @@
 .nb-tab__list--underline .nb-tab__item--active::after { transform: scaleX(1); }
 
 /* text */
-.nb-tab__list--text { gap: 12px; }
+.nb-tab__list--text { gap: var(--spacing-12); }
 
 /* box */
-.nb-tab__list--box { background: var(--color-lb-300); padding: 4px; border-radius: 10px; gap: 4px; }
+.nb-tab__list--box { background: var(--color-lb-300); padding: var(--spacing-4); border-radius: var(--radius-10); gap: var(--spacing-4); }
 .nb-tab__list--box .nb-tab__item { border-radius: 7px; }
 .nb-tab__list--box .nb-tab__item--active { background: #fff; box-shadow: 0 1px 3px rgba(0,0,0,0.08); }
 
 /* fill / fill-justify */
-.nb-tab__list--fill, .nb-tab__list--fill-justify { border: 1px solid var(--color-bc-200); border-radius: 8px; padding: 3px; gap: 3px; }
-.nb-tab__list--fill .nb-tab__item, .nb-tab__list--fill-justify .nb-tab__item { border-radius: 6px; }
+.nb-tab__list--fill, .nb-tab__list--fill-justify { border: 1px solid var(--color-bc-200); border-radius: var(--radius-8); padding: 3px; gap: 3px; }
+.nb-tab__list--fill .nb-tab__item, .nb-tab__list--fill-justify .nb-tab__item { border-radius: var(--radius-6); }
 .nb-tab__list--fill .nb-tab__item--active, .nb-tab__list--fill-justify .nb-tab__item--active { background: var(--color-pc-800); color: #fff; }
 
-.nb-tab__panel { padding: 20px 4px; color: var(--semantic-text); font-size: 14px; }
+.nb-tab__panel { padding: var(--spacing-20) var(--spacing-4); color: var(--semantic-text); font-size: 14px; }

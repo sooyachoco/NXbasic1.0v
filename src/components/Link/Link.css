@@ -9,7 +9,7 @@
 .nb-link--secondary { color: var(--color-bc-800); }
 .nb-link--secondary:hover { color: var(--color-bc-1000); }
 .nb-link--danger { color: var(--color-r-300); }
-.nb-link--danger:hover { color: #c33636; }
+.nb-link--danger:hover { color: var(--semantic-danger-hover); }
 
 .nb-link--underline-none { text-decoration: none; }
 .nb-link--underline-always { text-decoration: underline; }

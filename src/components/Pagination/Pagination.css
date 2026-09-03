@@ -1,7 +1,7 @@
 .nb-pagination {
   display: inline-flex;
   align-items: center;
-  gap: 4px;
+  gap: var(--spacing-4);
   font-family: var(--font-family-base);
 }
 
@@ -12,9 +12,9 @@
   justify-content: center;
   min-width: 36px;
   height: 36px;
-  padding: 0 6px;
+  padding: 0 var(--spacing-6);
   border: none;
-  border-radius: 8px;
+  border-radius: var(--radius-8);
   background: transparent;
   color: var(--color-bc-700);
   font-family: inherit;

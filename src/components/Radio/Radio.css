@@ -1,6 +1,6 @@
 .nb-radio-group {
   display: flex;
-  gap: 16px;
+  gap: var(--spacing-16);
 }
 .nb-radio-group--row { flex-direction: row; flex-wrap: wrap; }
 .nb-radio-group--column { flex-direction: column; }
@@ -8,7 +8,7 @@
 .nb-radio {
   display: inline-flex;
   align-items: center;
-  gap: 8px;
+  gap: var(--spacing-8);
   font-family: var(--font-family-base);
   cursor: pointer;
   user-select: none;
@@ -29,13 +29,13 @@
   align-items: center;
   justify-content: center;
   border: 1.5px solid var(--color-bc-400);
-  border-radius: 50%;
+  border-radius: var(--radius-circle);
   background: #fff;
   transition: border-color 0.15s ease;
 }
 .nb-radio__dot::after {
   content: '';
-  border-radius: 50%;
+  border-radius: var(--radius-circle);
   background: #fff;
   transform: scale(0);
   transition: transform 0.15s ease;

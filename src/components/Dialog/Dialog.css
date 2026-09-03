@@ -5,7 +5,7 @@
   display: flex;
   justify-content: center;
   background: rgba(23, 25, 28, 0.5);
-  padding: 24px;
+  padding: var(--spacing-24);
   font-family: var(--font-family-base);
 }
 .nb-dialog__overlay--no-backdrop { background: transparent; }
@@ -16,27 +16,27 @@
 .nb-dialog {
   display: flex;
   flex-direction: column;
-  gap: 16px;
+  gap: var(--spacing-16);
   width: 100%;
   background: #fff;
-  border-radius: 16px;
-  padding: 24px;
+  border-radius: var(--radius-16);
+  padding: var(--spacing-24);
   box-shadow: 0 16px 48px rgba(0, 0, 0, 0.24);
 }
 .nb-dialog--s { max-width: 360px; }
 .nb-dialog--m { max-width: 480px; }
 .nb-dialog--l { max-width: 640px; }
 
-.nb-dialog__header { display: flex; align-items: flex-start; justify-content: space-between; gap: 12px; }
+.nb-dialog__header { display: flex; align-items: flex-start; justify-content: space-between; gap: var(--spacing-12); }
 .nb-dialog__title { margin: 0; font-size: 20px; font-weight: var(--font-weight-bold); color: var(--semantic-text-strong); }
-.nb-dialog__description { margin: 6px 0 0; font-size: 14px; color: var(--color-bc-700); line-height: 1.5; }
+.nb-dialog__description { margin: var(--spacing-6) 0 0; font-size: 14px; color: var(--color-bc-700); line-height: 1.5; }
 
 .nb-dialog__close {
   flex-shrink: 0;
   width: 28px;
   height: 28px;
   border: none;
-  border-radius: 6px;
+  border-radius: var(--radius-6);
   background: transparent;
   color: var(--color-bc-600);
   font-size: 22px;
@@ -47,6 +47,6 @@
 
 .nb-dialog__body { font-size: 14px; color: var(--semantic-text); line-height: 1.6; }
 
-.nb-dialog__footer { display: flex; gap: 8px; justify-content: flex-end; }
+.nb-dialog__footer { display: flex; gap: var(--spacing-8); justify-content: flex-end; }
 .nb-dialog__footer--full { }
 .nb-dialog__footer--full > * { flex: 1; }
